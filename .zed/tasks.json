@@ -1,0 +1,26 @@
+[
+  {
+    "label": "Simulator starten",
+    "command": "connectiq",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "never"
+  },
+  {
+    "label": "Build & Run (fr265)",
+    "command": "monkeyc -d fr265 -f monkey.jungle -o bin/app.prg -y ~/.garmin/developer_key.der -w -l 3 && monkeydo bin/app.prg fr265",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "Nur Kompilieren (fr265)",
+    "command": "monkeyc -d fr265 -f monkey.jungle -o bin/app.prg -y ~/.garmin/developer_key.der -w -l 3",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  }
+]

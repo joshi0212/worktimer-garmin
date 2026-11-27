@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<iq:manifest version="3" xmlns:iq="http://www.garmin.com/xml/connectiq">
+    <iq:application id="b07ceae183de48d2909e2a1ad48f5827"
+                    type="watch-app"
+                    name="@Strings.AppName"
+                    entry="MainApp"
+                    launcherIcon="@Drawables.LauncherIcon"
+                    minApiLevel="4.2.0">
+        <iq:products>
+            <iq:product id="fr265"/>
+        </iq:products>
+        <iq:permissions>
+            <!-- Fuer den Sync per makeWebRequest ueber das gekoppelte Smartphone -->
+            <iq:uses-permission id="Communications"/>
+        </iq:permissions>
+        <iq:languages>
+            <iq:language>deu</iq:language>
+            <iq:language>eng</iq:language>
+        </iq:languages>
+        <iq:barrels/>
+    </iq:application>
+</iq:manifest>
